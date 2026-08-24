@@ -36,12 +36,12 @@ DEBUG = env("DJANGO_DEBUG")
 #ALLOWED_HOSTS = ["*"]
 
 ALLOWED_HOSTS = [
-    'td20260823.up.railway.app/',
+    'td20260823.up.railway.app',
     'localhost',
     '127.0.0.1',
 ]
 
-CSRF_TRUSTED_ORIGINS = [ "https://td20260823.up.railway.app/",]
+CSRF_TRUSTED_ORIGINS = [ "https://td20260823.up.railway.app",]
 
 # Application definition
 
