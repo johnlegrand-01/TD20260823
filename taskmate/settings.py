@@ -36,7 +36,7 @@ DEBUG = env("DJANGO_DEBUG")
 #ALLOWED_HOSTS = ["*"]
 
 ALLOWED_HOSTS = [
-    'https://td20260823.up.railway.app/',
+    'td20260823.up.railway.app/',
     'localhost',
     '127.0.0.1',
 ]
